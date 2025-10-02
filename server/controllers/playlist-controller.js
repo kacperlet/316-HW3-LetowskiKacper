@@ -90,6 +90,15 @@ readPlaylistById = async (req, res) => {
         return res.status(200).json({ success: true, playlist: list })
     }).catch(err => console.log(err))
 }
+deletePlaylistById = async (req, res) => {
+    await Playlist.findByIdAndDelete(req.params.id, (err) => {
+        if (err) {
+            return res.status(400).json({ success: false, error: err })
+        }
+
+        return res.status(200).json({ success: true});
+    }).catch(err => console.log(err))
+}
 readAllPlaylists = async (req, res) => {
     await Playlist.find({}, (err, playlists) => {
         if (err) {
@@ -134,5 +143,6 @@ module.exports = {
     readAllPlaylists,
     readPlaylistPairs,
     readPlaylistById,
-    updatePlaylistById
+    updatePlaylistById,
+    deletePlaylistById
 }
