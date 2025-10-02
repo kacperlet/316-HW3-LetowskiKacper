@@ -39,6 +39,48 @@ createPlaylist = (req, res) => {
             })
         })
 }
+updatePlaylistById = async (req, res) => {
+    const body = req.body;
+    console.log("updatePlaylist body: " + body);
+
+    if (!body) {
+        return res.status(400).json({
+            success: false,
+            error: 'You must provide a Playlist',
+        })
+    }
+    
+    await Playlist.findOne({ _id: req.params.id }, (err, list) => {
+        if (err) {
+            return res.status(400).json({ success: false, error: err })
+        }
+
+        if (body.name != null)
+        {
+            list.name = body.name;
+        }
+        if (body.songs != null)
+        {
+            list.songs = body.songs; // we could individually update the songs, but oh well
+        }
+
+        list
+            .save()
+            .then(() => {
+                return res.status(200).json({
+                    success: true,
+                    playlist: list,
+                    message: 'Playlist Updated!',
+                })
+            })
+            .catch(error => {
+                return res.status(400).json({
+                    error,
+                    message: 'Playlist Not Updated!',
+                })
+            })
+    }).catch(err => console.log(err))
+}
 readPlaylistById = async (req, res) => {
     await Playlist.findOne({ _id: req.params.id }, (err, list) => {
         if (err) {
@@ -92,4 +134,5 @@ module.exports = {
     readAllPlaylists,
     readPlaylistPairs,
     readPlaylistById,
+    updatePlaylistById
 }
