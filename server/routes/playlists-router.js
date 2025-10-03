@@ -19,4 +19,6 @@ router.get('/playlists', PlaylistController.readAllPlaylists)
 router.get('/playlists/:startsWith', PlaylistController.readAllPlaylistsStartingWith);
 router.get('/playlistpairs', PlaylistController.readPlaylistPairs)
 
+router.get('/songs', PlaylistController.readSongs);
+
 module.exports = router

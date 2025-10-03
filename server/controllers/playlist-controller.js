@@ -152,6 +152,49 @@ readPlaylistPairs = async (req, res) => {
         }
     }).catch(err => console.log(err))
 }
+readSongs = async (req, res) => {
+    const pipeline = [];
+
+    // unwind each element in the array into its own object
+    pipeline.push({
+        $unwind: {path: '$songs'}
+    });
+
+    // filter song objects by query parameter
+    let matchObject = {};
+    if (req.query.title)
+        matchObject['songs.title'] = {'$eq': req.query.title};
+    if (req.query.artist)
+        matchObject['songs.artist'] = {'$eq': req.query.artist};
+    if (req.query.year)
+        matchObject['songs.year'] = {'$eq': Number(req.query.year)};
+    if (req.query.youTubeId)
+        matchObject['songs.youTubeId'] = {'$eq': req.query.youTubeId};
+    pipeline.push({
+        $match: matchObject
+    });
+
+    // group song objects into a single array using only the song fields
+    pipeline.push({
+        $group: 
+            {
+                _id: '$songs._id',
+                title: { $first: "$songs.title" },
+                artist: { $first: "$songs.artist" },
+                year: { $first: "$songs.year" },
+                youTubeId: { $first: "$songs.youTubeId"}
+            }
+    });
+
+    const aggr = await Playlist.aggregate(pipeline, (err) => {
+        if (err) {
+            return res.status(400).json({ success: false, error: err })
+        }
+    }).catch(err => console.log(err));
+    console.log(aggr);
+
+    res.status(200).json({ success: true, songs: aggr })
+}
 
 module.exports = {
     createPlaylist,
@@ -160,5 +203,6 @@ module.exports = {
     readPlaylistPairs,
     readPlaylistById,
     updatePlaylistById,
-    deletePlaylistById
+    deletePlaylistById,
+    readSongs
 }
