@@ -16,6 +16,7 @@ router.put('/playlist/:id', PlaylistController.updatePlaylistById)
 router.delete('/playlist/:id', PlaylistController.deletePlaylistById)
 
 router.get('/playlists', PlaylistController.readAllPlaylists)
+router.get('/playlists/:startsWith', PlaylistController.readAllPlaylistsStartingWith);
 router.get('/playlistpairs', PlaylistController.readPlaylistPairs)
 
 module.exports = router

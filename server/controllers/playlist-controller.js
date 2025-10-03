@@ -112,6 +112,21 @@ readAllPlaylists = async (req, res) => {
         return res.status(200).json({ success: true, data: playlists })
     }).catch(err => console.log(err))
 }
+readAllPlaylistsStartingWith = async (req, res) => {
+    let query = req.params.startsWith;
+    console.log("Query: %s", query)
+    await Playlist.find({ name: { $regex: '^' + query} }, (err, playlists) => {
+        if (err) {
+            return res.status(400).json({ success: false, error: err })
+        }
+        if (!playlists.length) {
+            return res
+                .status(404)
+                .json({ success: false, error: `Playlists not found` })
+        }
+        return res.status(200).json({ success: true, data: playlists })
+    }).catch(err => console.log(err))
+}
 readPlaylistPairs = async (req, res) => {
     await Playlist.find({}, (err, playlists) => {
         if (err) {
@@ -141,6 +156,7 @@ readPlaylistPairs = async (req, res) => {
 module.exports = {
     createPlaylist,
     readAllPlaylists,
+    readAllPlaylistsStartingWith,
     readPlaylistPairs,
     readPlaylistById,
     updatePlaylistById,
