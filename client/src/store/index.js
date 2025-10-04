@@ -380,7 +380,27 @@ export const useGlobalStore = () => {
     // THIS FUNCTION CREATES A NEW SONG IN THE CURRENT LIST
     // USING THE PROVIDED DATA AND PUTS THIS SONG AT INDEX
     store.createSong = function(index, song) {
+        const list = store.currentList;
+        list.songs.splice(index, 0, song);
 
+        async function asyncCreateSong() {
+            let response = await requestSender.updatePlaylist(list._id, list.songs);
+
+            if (response.data.success)
+            {
+                storeReducer({
+                    type: GlobalStoreActionType.SET_CURRENT_LIST,
+                    payload: list
+                })
+                console.log("Created song");
+                console.log(response.data)
+            }
+            else
+            {
+                console.log("Failed to create song");
+            }
+        }
+        asyncCreateSong();
     }
     // THIS FUNCTION MOVES A SONG IN THE CURRENT LIST FROM
     // start TO end AND ADJUSTS ALL OTHER ITEMS ACCORDINGLY
@@ -398,7 +418,14 @@ export const useGlobalStore = () => {
     }
     // THIS ADDS A BRAND NEW SONG
     store.addNewSong = () => {
-
+        let index = store.currentList.songs.length;
+        let song = {
+            title: "untitled",
+            year: "2000",
+            artist: "unknown",
+            youTubeId: "dQw4w9WgXcQ"
+        }
+        store.createSong(index, song);
     }
     
     // THIS FUNCDTION ADDS A CreateSong_Transaction TO THE TRANSACTION STACK
