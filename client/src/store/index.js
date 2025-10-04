@@ -307,7 +307,31 @@ export const useGlobalStore = () => {
         getListToDelete(id);
     }
     store.deleteMarkedList = function() {
-        store.hideModals();
+        let id = store.listIdMarkedForDeletion;
+        async function asyncDeleteList() {
+            const response = await requestSender.deletePlaylist(id);
+            if (response.data.success) {
+
+                store.hideModals();
+
+                // update idNamesPair
+                let newIdNamesPair = store.idNamePairs.filter((pair) => {
+                    return (pair._id !== id);
+                });
+                storeReducer({
+                    type: GlobalStoreActionType.LOAD_ID_NAME_PAIRS,
+                    payload: newIdNamesPair
+                });
+
+                console.log("Deleted Playlist!");
+            }
+            else 
+            {
+                console.log("Some error occured while deleting list");
+                store.hideModals();
+            }
+        }
+        asyncDeleteList();
     }
     // THIS FUNCTION SHOWS THE MODAL FOR PROMPTING THE USER
     // TO SEE IF THEY REALLY WANT TO DELETE THE LIST
