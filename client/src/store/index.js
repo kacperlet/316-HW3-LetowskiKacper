@@ -443,7 +443,28 @@ export const useGlobalStore = () => {
     // THIS FUNCTION REMOVES THE SONG AT THE index LOCATION
     // FROM THE CURRENT LIST
     store.removeSong = function(index) {
+        const list = store.currentList;
+        list.songs.splice(index, 1);
 
+        let payload = { songs: list.songs }
+        async function asyncRemoveSong() {
+            let response = await requestSender.updatePlaylist(list._id, payload);
+
+            if (response.data.success)
+            {
+                storeReducer({
+                    type: GlobalStoreActionType.SET_CURRENT_LIST,
+                    payload: list
+                })
+                console.log("Removed song");
+                console.log(response.data)
+            }
+            else
+            {
+                console.log("Failed to remove song");
+            }
+        }
+        asyncRemoveSong();
     }
     // THIS FUNCTION UPDATES THE TEXT IN THE ITEM AT index TO text
     store.updateSong = function(index, songData) {
