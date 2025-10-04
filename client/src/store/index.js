@@ -494,20 +494,15 @@ export const useGlobalStore = () => {
     // THIS ADDS A BRAND NEW SONG
     store.addNewSong = () => {
         let index = store.currentList.songs.length;
-        let song = {
-            title: "untitled",
-            year: "2000",
-            artist: "unknown",
-            youTubeId: "dQw4w9WgXcQ"
-        }
-        store.createSong(index, song);
+        store.addCreateSongTransaction(index, "untitled", 2000, "unknown", "dQw4w9WgXcQ");
     }
     
     // THIS FUNCDTION ADDS A CreateSong_Transaction TO THE TRANSACTION STACK
-    store.addCreateSongTransaction = (index, title, artist, youTubeId) => {
+    store.addCreateSongTransaction = (index, title, year, artist, youTubeId) => {
         // ADD A SONG ITEM AND ITS NUMBER
         let song = {
             title: title,
+            year: year,
             artist: artist,
             youTubeId: youTubeId
         };
