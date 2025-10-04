@@ -468,7 +468,28 @@ export const useGlobalStore = () => {
     }
     // THIS FUNCTION UPDATES THE TEXT IN THE ITEM AT index TO text
     store.updateSong = function(index, songData) {
+        const list = store.currentList;
+        list.songs[index] = songData;
 
+        let payload = { songs: list.songs }
+        async function asyncUpdateSong() {
+            let response = await requestSender.updatePlaylist(list._id, payload);
+
+            if (response.data.success)
+            {
+                storeReducer({
+                    type: GlobalStoreActionType.SET_CURRENT_LIST,
+                    payload: list
+                })
+                console.log("Updated song");
+                console.log(response.data)
+            }
+            else
+            {
+                console.log("Failed to updated song");
+            }
+        }
+        asyncUpdateSong();
     }
     // THIS ADDS A BRAND NEW SONG
     store.addNewSong = () => {
