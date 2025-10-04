@@ -11,9 +11,9 @@ import { GlobalStoreContext } from '../store'
 function PlaylistCard(props) {
     const { store } = useContext(GlobalStoreContext);
     const [ editActive, setEditActive ] = useState(false);
-    const [ text, setText ] = useState("");
     store.history = useHistory();
     const { idNamePair, selected } = props;
+    const [ text, setText ] = useState(idNamePair.name);
 
     function handleLoadList(event) {
         if (!event.target.disabled) {
@@ -54,7 +54,14 @@ function PlaylistCard(props) {
         }
     }
     function handleUpdateText(event) {
+        console.log("PlaylistCard handleUpdateText: " + event.target.value);
         setText(event.target.value );
+    }
+    function handleOnBlur(event) {
+        console.log("PlaylistCard handleBlur: " + text);
+        let id = event.target.id.substring("list-".length);
+        store.changeListName(id, text);
+        toggleEdit();
     }
 
     let selectClass = "unselected-list-card";
@@ -103,6 +110,7 @@ function PlaylistCard(props) {
                 type='text'
                 onKeyPress={handleKeyPress}
                 onChange={handleUpdateText}
+                onBlur={handleOnBlur}
                 defaultValue={idNamePair.name}
             />;
     }

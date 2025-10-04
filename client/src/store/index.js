@@ -206,7 +206,35 @@ export const useGlobalStore = () => {
 
     // THIS FUNCTION PROCESSES CHANGING A LIST NAME
     store.changeListName = function (id, newName) {
- 
+        console.log(id, newName);
+        let currentList = null;
+        storeReducer({
+            type: GlobalStoreActionType.CHANGE_LIST_NAME,
+            payload: {
+                idNamePairs: store.idNamePairs.map((list) => {
+                    if (list._id === id)
+                    {
+                        currentList = {
+                            _id: id,
+                            name: newName
+                        };
+                        return currentList;
+                    }
+                    else
+                        return list;
+                }),
+                currentList: store.currentList
+            }
+        })
+        
+        async function asyncChangeListName() {
+            let payload = {name: newName, songs:currentList.songs};
+            const response = await requestSender.updatePlaylist(id, payload);
+
+            console.log(response);
+        }
+
+        asyncChangeListName();
     }
 
     // THIS FUNCTION PROCESSES CLOSING THE CURRENTLY LOADED LIST
