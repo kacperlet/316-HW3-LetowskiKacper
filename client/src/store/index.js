@@ -407,7 +407,38 @@ export const useGlobalStore = () => {
     // THIS FUNCTION MOVES A SONG IN THE CURRENT LIST FROM
     // start TO end AND ADJUSTS ALL OTHER ITEMS ACCORDINGLY
     store.moveSong = function(start, end) {
+        const list = store.currentList;
+        if (start === end)
+            return;
+        else if (start < end)
+        {
+            list.songs.splice(end+1, 0, list.songs[start]);
+            list.songs.splice(start, 1);
+        }
+        else {
+            list.songs.splice(end, 0, list.songs[start]);
+            list.songs.splice(start+1, 1);
+        }
 
+        let payload = { songs: list.songs }
+        async function asyncMoveSong() {
+            let response = await requestSender.updatePlaylist(list._id, payload);
+
+            if (response.data.success)
+            {
+                storeReducer({
+                    type: GlobalStoreActionType.SET_CURRENT_LIST,
+                    payload: list
+                })
+                console.log("Moved song");
+                console.log(response.data)
+            }
+            else
+            {
+                console.log("Failed to move song");
+            }
+        }
+        asyncMoveSong();
     }
     // THIS FUNCTION REMOVES THE SONG AT THE index LOCATION
     // FROM THE CURRENT LIST
