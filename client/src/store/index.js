@@ -383,8 +383,10 @@ export const useGlobalStore = () => {
         const list = store.currentList;
         list.songs.splice(index, 0, song);
 
+        let payload = { songs: list.songs }
+
         async function asyncCreateSong() {
-            let response = await requestSender.updatePlaylist(list._id, list.songs);
+            let response = await requestSender.updatePlaylist(list._id, payload);
 
             if (response.data.success)
             {

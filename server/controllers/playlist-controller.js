@@ -41,8 +41,9 @@ createPlaylist = (req, res) => {
 }
 updatePlaylistById = async (req, res) => {
     const body = req.body;
-    console.log("updatePlaylist body: " + body);
-
+    console.log("updatePlaylist called");
+    console.log(body);
+    
     if (!body) {
         return res.status(400).json({
             success: false,
