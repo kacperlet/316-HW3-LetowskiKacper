@@ -1,0 +1,669 @@
+{
+	"info": {
+		"_postman_id": "0319d82d-0ee2-44a5-a4ac-9d248443c603",
+		"name": "Playlister",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48977720",
+		"_collection_link": "https://kacper-letowski-3940126.postman.co/workspace/Kacper-Letowski's-Workspace~03cab200-7273-4fee-8942-c93b4140c553/collection/48977720-0319d82d-0ee2-44a5-a4ac-9d248443c603?action=share&source=collection_link&creator=48977720"
+	},
+	"item": [
+		{
+			"name": "Create Playlist",
+			"item": [
+				{
+					"name": "Create Spacey",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Spacey\",\r\n    \"songs\": [\r\n        {\r\n            \"title\": \"Across the Universe\",\r\n            \"artist\": \"The Beatles\",\r\n            \"year\": 1969,\r\n            \"youTubeId\": \"90M60PzmxEE\"\r\n        },\r\n        {\r\n            \"title\": \"Astronomy Domine\",\r\n            \"artist\": \"Pink Floyd\",\r\n            \"year\": 1967,\r\n            \"youTubeId\": \"8UbNbor3OqQ\"\r\n        },\r\n        {\r\n            \"title\": \"Black Hole Sun\",\r\n            \"artist\": \"Soundgarden\",\r\n            \"year\": 1994,\r\n            \"youTubeId\": \"3mbBbFH9fAg\"\r\n        },\r\n        {\r\n            \"title\": \"Brain Damage/Eclipse\",\r\n            \"artist\": \"Pink Floyd\",\r\n            \"year\": 1973,\r\n            \"youTubeId\": \"g1OOQP1-wOE\"\r\n        },\r\n        {\r\n            \"title\": \"Fly Me to the Moon\",\r\n            \"artist\": \"Frank Sinatra\",\r\n            \"year\": 1964,\r\n            \"youTubeId\": \"ZEcqHA7dbwM\"\r\n        },\r\n        {\r\n            \"title\": \"In the Meantime\",\r\n            \"artist\": \"Spacehog\",\r\n            \"year\": 1994,\r\n            \"youTubeId\": \"PCsGRCf8T9Y\"\r\n        },\r\n        {\r\n            \"title\": \"Major Tom\",\r\n            \"artist\": \"Peter Shilling\",\r\n            \"year\": 1982,\r\n            \"youTubeId\": \"wO0A0XcWy88\"\r\n        },\r\n        {\r\n            \"title\": \"Man on the Moon\",\r\n            \"artist\": \"REM\",\r\n            \"year\": 1992,\r\n            \"youTubeId\": \"dLxpNiF0YKs\"\r\n        },\r\n        {\r\n            \"title\": \"Rocket Man\",\r\n            \"artist\": \"Elton John\",\r\n            \"year\": 1972,\r\n            \"youTubeId\": \"DtVBCG6ThDk\"\r\n        },\r\n        {\r\n            \"title\": \"Set the Controls for the Heart of the Sun\",\r\n            \"artist\": \"Pink Floyd\",\r\n            \"year\": 1968,\r\n            \"youTubeId\": \"qupVCTn5Dko\"\r\n        },\r\n        {\r\n            \"title\": \"Space Oddity\",\r\n            \"artist\": \"David Bowie\",\r\n            \"year\": 1969,\r\n            \"youTubeId\": \"iYYRH4apXDo\"\r\n        },\r\n        {\r\n            \"title\": \"Space Song\",\r\n            \"artist\": \"Beach House\",\r\n            \"year\": 2015,\r\n            \"youTubeId\": \"RBtlPT23PTM\"\r\n        },\r\n        {\r\n            \"title\": \"Starless\",\r\n            \"artist\": \"King Crimson\",\r\n            \"year\": 1974,\r\n            \"youTubeId\": \"OfR6_V91fG8\"\r\n        },\r\n        {\r\n            \"title\": \"Starman\",\r\n            \"artist\": \"David Bowie\",\r\n            \"year\": 1972,\r\n            \"youTubeId\": \"t365MuktYQs\"\r\n        },\r\n        {\r\n            \"title\": \"Starship Trooper\",\r\n            \"artist\": \"Yes\",\r\n            \"year\": 1971,\r\n            \"youTubeId\": \"xk4U8BembHM\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Any Colour You Like",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Any Colour You Like\",\r\n    \"songs\": [\r\n        {\r\n            \"title\": \"99 Red Balloons\",\r\n            \"artist\": \"Nena\",\r\n            \"year\": 1984,\r\n            \"youTubeId\": \"Fpu5a0Bl8eY\"\r\n        },\r\n        {\r\n            \"title\": \"Big Blue Sun\",\r\n            \"artist\": \"Adrian Belew\",\r\n            \"year\": 1986,\r\n            \"youTubeId\": \"DMkEmW2awQw\"\r\n        },\r\n        {\r\n            \"title\": \"Black Dog\",\r\n            \"artist\": \"Led Zeppelin\",\r\n            \"year\": 1971,\r\n            \"youTubeId\": \"2KPEHohJMuw\"\r\n        },\r\n        {\r\n            \"title\": \"Golden Brown\",\r\n            \"artist\": \"The Stranglers\",\r\n            \"year\": 1981,\r\n            \"youTubeId\": \"7KIHvuMl4Kk\"\r\n        },\r\n        {\r\n            \"title\": \"Goodbye Yellow Brick Road\",\r\n            \"artist\": \"Elton John\",\r\n            \"year\": 1973,\r\n            \"youTubeId\": \"wy709iNG6i8\"\r\n        },\r\n        {\r\n            \"title\": \"Green is the Colour\",\r\n            \"artist\": \"Pink Floyd\",\r\n            \"year\": 1969,\r\n            \"youTubeId\": \"4XeWngFZaa8\"\r\n        },\r\n        {\r\n            \"title\": \"In the Court of the Crimson King\",\r\n            \"artist\": \"King Crimson\",\r\n            \"year\": 1969,\r\n            \"youTubeId\": \"ukgraQ-xkp4\"\r\n        },\r\n        {\r\n            \"title\": \"Orange Crush\",\r\n            \"artist\": \"REM\",\r\n            \"year\": 1988,\r\n            \"youTubeId\": \"_mSmOcmk7uQ\"\r\n        },\r\n        {\r\n            \"title\": \"Pink Houses\",\r\n            \"artist\": \"John Mellancamp\",\r\n            \"year\": 1983,\r\n            \"youTubeId\": \"qOfkpu6749w\"\r\n        },\r\n        {\r\n            \"title\": \"Purple Rain\",\r\n            \"artist\": \"Prince\",\r\n            \"year\": 1984,\r\n            \"youTubeId\": \"TvnYmWpD_T8\"\r\n        },\r\n        {\r\n            \"title\": \"White Lines\",\r\n            \"artist\": \"Grandmaster Flash and the Furious Five\",\r\n            \"year\": 1983,\r\n            \"youTubeId\": \"DwRXI-y6M9o\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Don't Be Rude",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Don't be Rude\",\r\n    \"songs\": [\r\n        {\r\n            \"title\": \"A Message to You Rudy\",\r\n            \"artist\": \"The Specials\",\r\n            \"year\": 1979,\r\n            \"youTubeId\": \"cntvEDbagAw\"\r\n        },\r\n        {\r\n            \"title\": \"Rudie Can't Fail\",\r\n            \"artist\": \"The Clash\",\r\n            \"year\": 1979,\r\n            \"youTubeId\": \"uEK9oK02D1M\"\r\n        }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Old Songs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Old Songs\",\r\n    \"songs\":\r\n    [\r\n        { \"title\": \"Hooked on a Feeling\", \"artist\": \"Blue Swede & Björn Skifs\", \"year\": 1974, \"youTubeId\": \"l6DepmNwbn8\" },\r\n        { \"title\": \"Immigrant Song\", \"artist\": \"Led Zeppelin\", \"year\": 1970, \"youTubeId\": \"P3Y8OWkiUts\" },\r\n        { \"title\": \"Renegade\", \"artist\": \"Styx\", \"year\": 1978, \"youTubeId\": \"E9eLz4DrwF8\" },\r\n        { \"title\": \"Pressure\", \"artist\": \"Billy Joel\", \"year\": 1982, \"youTubeId\": \"Iyv905Q2omU\" },\r\n        { \"title\": \"We Are the People\", \"artist\": \"Empire of the Sun\", \"year\": 2008, \"youTubeId\": \"4WOcJRLWWZY\" },\r\n        { \"title\": \"Like a Prayer\", \"artist\": \"Madonna\", \"year\": 1989, \"youTubeId\": \"79fzeNUqQbQ\" },\r\n        { \"title\": \"Material Girl\", \"artist\": \"Madonna\", \"year\": 1984, \"youTubeId\": \"6p-lDYPR2P8\" },\r\n        { \"title\": \"All That She Wants\", \"artist\": \"Ace of Base\", \"year\": 1993, \"youTubeId\": \"d73tiBBzvFM\" },\r\n        { \"title\": \"Fantasy\", \"artist\": \"Mariah Carey\", \"year\": 1995, \"youTubeId\": \"qq09UkPRdFY\" },\r\n        { \"title\": \"Lovefool\", \"artist\": \"The Cardigans\", \"year\": 1996, \"youTubeId\": \"NI6aOFI7hms\" },\r\n        { \"title\": \"...Baby One More Time\", \"artist\": \"Britney Spears\", \"year\": 1998, \"youTubeId\": \"C-u5WLJ9Yk4\" },\r\n        { \"title\": \"Cherry Bomb\", \"artist\": \"The Runaways\", \"year\": 1976, \"youTubeId\": \"q9dvwVMsGn8\" },\r\n        { \"title\": \"Deceptacon\", \"artist\": \"Le Tigre\", \"year\": 1999, \"youTubeId\": \"VG9UJJposmg\" },\r\n        { \"title\": \"Carry On Wayward Son\", \"artist\": \"Kansas\", \"year\": 1976, \"youTubeId\": \"P5ZJui3aPoQ\" },\r\n        { \"title\": \"Be My Baby\", \"artist\": \"The Ronettes\", \"year\": 1963, \"youTubeId\": \"e-dr1PZZMds\" },\r\n        { \"title\": \"Message in a Bottle\", \"artist\": \"The Police\", \"year\": 1979, \"youTubeId\": \"MbXWrmQW-OE\" },\r\n        { \"title\": \"Wish You Were Here\", \"artist\": \"Pink Floyd\", \"year\": 1975, \"youTubeId\": \"IXdNnw99-Ic\" },\r\n        { \"title\": \"Yellow Submarine\", \"artist\": \"The Beatles\", \"year\": 1966, \"youTubeId\": \"ztHxu-13UqI\" },\r\n        { \"title\": \"Master of Puppets\", \"artist\": \"Metallica\", \"year\": 1986, \"youTubeId\": \"6xjJ2XIbGRk\" },\r\n        { \"title\": \"Ring of Fire\", \"artist\": \"Johnny Cash\", \"year\": 1963, \"youTubeId\": \"5WyLhwYFgmk\" }\r\n\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Favorite Songs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Favorite Songs\",\r\n    \"songs\":\r\n    [\r\n        { \"title\": \"The Real Slim Shady\", \"artist\": \"Eminem\", \"year\": 2000, \"youTubeId\": \"eJO5HU_7_1w\" },\r\n        { \"title\": \"To Ashes and Blood\", \"artist\": \"Woodkid\", \"year\": 2024, \"youTubeId\": \"HFVM4QE1qBA\" },\r\n        { \"title\": \"Without Me\", \"artist\": \"Eminem\", \"year\": 2002, \"youTubeId\": \"6NXmi5heHdU\" },\r\n        { \"title\": \"Stronger\", \"artist\": \"Kanye West\", \"year\": 2007, \"youTubeId\": \"PsO6ZnUZI0g\" },\r\n        { \"title\": \"Dynasties and Dystopia\", \"artist\": \"Denzel Curry\", \"year\": 2024, \"youTubeId\": \"atx7AlYB_z4\" },\r\n        { \"title\": \"Feel Good Inc.\", \"artist\": \"Gorillaz\", \"year\": 2005, \"youTubeId\": \"HyHNuVaZJ-k\" },\r\n        { \"title\": \"Feel It\", \"artist\": \"d4vd\", \"year\": 2024, \"youTubeId\": \"3hgabcFcp4A\" },\r\n        { \"title\": \"One More Hour\", \"artist\": \"Tame Impala\", \"year\": 2019, \"youTubeId\": \"Y0U6u2D8cMU\" },\r\n        { \"title\": \"undressed\", \"artist\": \"sombr\", \"year\": 2025, \"youTubeId\": \"z0wT6CrEGYg\" },\r\n        { \"title\": \"Let It Happen\", \"artist\": \"Tame Impala\", \"year\": 2015, \"youTubeId\": \"NMRhx71bGo4\" },\r\n        { \"title\": \"Sunflower\", \"artist\": \"Post Malone\", \"year\": 2018, \"youTubeId\": \"ApXoWvfEYVU\" },\r\n        { \"title\": \"it boy\", \"artist\": \"bbno$\", \"year\": 2024, \"youTubeId\": \"QuvqzlxEO6g\" },\r\n        { \"title\": \"I Wonder\", \"artist\": \"Kanye West\", \"year\": 2007, \"youTubeId\": \"MxEjnYdfLXU\" },\r\n        { \"title\": \"Breezeblocks\", \"artist\": \"alt-J (∆)\", \"year\": 2012, \"youTubeId\": \"rVeMiVU77wo\" },\r\n        { \"title\": \"Make You Mine\", \"artist\": \"Madison Beer\", \"year\": 2018, \"youTubeId\": \"XFR7v5ix5hU\" },\r\n        { \"title\": \"i like the way you kiss me\", \"artist\": \"Artemas\", \"year\": 2024, \"youTubeId\": \"jVBsM8CM0AE\" },\r\n        { \"title\": \"End Of Beginning\", \"artist\": \"Djo\", \"year\": 2022, \"youTubeId\": \"xy3AcmW0lrQ\" },\r\n        { \"title\": \"Instant Crush\", \"artist\": \"Daft Punk\", \"year\": 2013, \"youTubeId\": \"a5uQMwRMHcs\" },\r\n        { \"title\": \"Daylight\", \"artist\": \"Joji\", \"year\": 2020, \"youTubeId\": \"9ilzBk0M4r4\" },\r\n        { \"title\": \"Am I Dreaming\", \"artist\": \"Metro Boomin, A$AP Rocky & Roisee\", \"year\": 2023, \"youTubeId\": \"7aUZtDaxS60\" }\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Create Interetsing Songs",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\":\"Interesting Songs\",\r\n    \"songs\":    \r\n    [\r\n        { \"title\": \"Welcome to the Internet\", \"artist\": \"Bo Burnham\", \"year\": 2021, \"youTubeId\": \"CLW3FnDa1nQ\" },\r\n        { \"title\": \"Darude - Sandstorm\", \"artist\": \"Darude\", \"year\": 1999, \"youTubeId\": \"y6120QOlsfU\" },\r\n        { \"title\": \"My Way\", \"artist\": \"Jschlatt\", \"year\": 2024, \"youTubeId\": \"0uksSl1Teek\" },\r\n        { \"title\": \"Revolution 9\", \"artist\": \"The Beatles\", \"year\": 2009, \"youTubeId\": \"SNdcFPjGsm8\" },\r\n        { \"title\": \"Space Oddity\", \"artist\": \"David Bowie\", \"year\": 1969, \"youTubeId\": \"iYYRH4apXDo\" },\r\n        { \"title\": \"Roundabout (2008 Remaster) / Roundabout\", \"artist\": \"Yes\", \"year\": 1971, \"youTubeId\": \"cPCLFtxpadE\" },\r\n        { \"title\": \"Axel F (Crazy Frog)\", \"artist\": \"Crazy Frog\", \"year\": 2005, \"youTubeId\": \"k85mRPqvMbE\" },\r\n        { \"title\": \"Fat\", \"artist\": \"Weird Al Yankovic\", \"year\": 1988, \"youTubeId\": \"gH5UMjMoTVI\" },\r\n        { \"title\": \"Crab Rave\", \"artist\": \"Noisestorm\", \"year\": 2018, \"youTubeId\": \"cE0wfjsybIQ\" },\r\n        { \"title\": \"Africa / Toto\", \"artist\": \"Toto\", \"year\": 1982, \"youTubeId\": \"dA8QJq_kVCk\" },\r\n        { \"title\": \"Amish Paradise\", \"artist\": \"Weird Al Yankovic\", \"year\": 1996, \"youTubeId\": \"lOfZLb33uCg\" },\r\n        { \"title\": \"Steve's Lava Chicken\", \"artist\": \"Jack Black\", \"year\": 2025, \"youTubeId\": \"41O_MydqxTU\" },\r\n        { \"title\": \"Super Idol\", \"artist\": \"Chí Cường Hứa\", \"year\": 2023, \"youTubeId\": \"n6Hwyq50YWc\" },\r\n        { \"title\": \"Gangnam Style\", \"artist\": \"PSY\", \"year\": 2012, \"youTubeId\": \"9bZkp7q19f0\" },\r\n        { \"title\": \"I LUV IT\", \"artist\": \"PSY\", \"year\": 2017, \"youTubeId\": \"Xvjnoagk6GU\" },\r\n        { \"title\": \"PPAP (Pen Pineapple Apple Pen)\", \"artist\": \"PIKOTARO\", \"year\": 2016, \"youTubeId\": \"NfuiB52K7X8\" },\r\n        { \"title\": \"Fei Yu-ching\", \"artist\": \"Yi Jian Mei\", \"year\": 2020, \"youTubeId\": \"UFQkmCDa93o\" },\r\n        { \"title\": \"Waka Waka\", \"artist\": \"Shakira\", \"year\": 2010, \"youTubeId\": \"pRpeEdMmmQ0\" },\r\n        { \"title\": \"Virtual Insanity\", \"artist\": \"Jamiroquai\", \"year\": 2009, \"youTubeId\": \"4JkIs37a2JE\" },\r\n        { \"title\": \"All Star\", \"artist\": \"Smash Mouth\", \"year\": 1999, \"youTubeId\": \"L_jWHffIx5E\" }\r\n\r\n    ]\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Read Playlist",
+			"item": [
+				{
+					"name": "Read Spacey (_id will be different each time it is created)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68dc12ebec1b0b5f8f3a628e",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68dc12ebec1b0b5f8f3a628e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Read Any Colour You Like (_id will be different each time it is created)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68dc12ebec1b0b5f8f3a628f",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68dc12ebec1b0b5f8f3a628f"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Read Don't Be Rude (_id will be different each time it is created)",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68d9bb1619024111c0004cdb",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68d9bb1619024111c0004cdb"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Read Old Songs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e84258b12f7f740f441636",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e84258b12f7f740f441636"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Read Favorite Songs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e84266b12f7f740f44164e",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e84266b12f7f740f44164e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Read Interesting Songs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e8426cb12f7f740f441664",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e8426cb12f7f740f441664"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Update Playlist",
+			"item": [
+				{
+					"name": "Update Playlist Name (Spacey)",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Not Spacey\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68dc12ebec1b0b5f8f3a628e",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68dc12ebec1b0b5f8f3a628e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete Song (Spacey) (Removed the Beetles)",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"Not Spacey\",\n    \"songs\": [\n            {\n                \"title\": \"Astronomy Domine\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1967,\n                \"youTubeId\": \"8UbNbor3OqQ\"\n            },\n            {\n                \"title\": \"Black Hole Sun\",\n                \"artist\": \"Soundgarden\",\n                \"year\": 1994,\n                \"youTubeId\": \"3mbBbFH9fAg\"\n            },\n            {\n                \"title\": \"Brain Damage/Eclipse\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1973,\n                \"youTubeId\": \"g1OOQP1-wOE\"\n            },\n            {\n                \"title\": \"Fly Me to the Moon\",\n                \"artist\": \"Frank Sinatra\",\n                \"year\": 1964,\n                \"youTubeId\": \"ZEcqHA7dbwM\"\n            },\n            {\n                \"title\": \"In the Meantime\",\n                \"artist\": \"Spacehog\",\n                \"year\": 1994,\n                \"youTubeId\": \"PCsGRCf8T9Y\"\n            },\n            {\n                \"title\": \"Major Tom\",\n                \"artist\": \"Peter Shilling\",\n                \"year\": 1982,\n                \"youTubeId\": \"wO0A0XcWy88\"\n            },\n            {\n                \"title\": \"Man on the Moon\",\n                \"artist\": \"REM\",\n                \"year\": 1992,\n                \"youTubeId\": \"dLxpNiF0YKs\"\n            },\n            {\n                \"title\": \"Rocket Man\",\n                \"artist\": \"Elton John\",\n                \"year\": 1972,\n                \"youTubeId\": \"DtVBCG6ThDk\"\n            },\n            {\n                \"title\": \"Set the Controls for the Heart of the Sun\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1968,\n                \"youTubeId\": \"qupVCTn5Dko\"\n            },\n            {\n                \"title\": \"Space Oddity\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1969,\n                \"youTubeId\": \"iYYRH4apXDo\"\n            },\n            {\n                \"title\": \"Space Song\",\n                \"artist\": \"Beach House\",\n                \"year\": 2015,\n                \"youTubeId\": \"RBtlPT23PTM\"\n            },\n            {\n                \"title\": \"Starless\",\n                \"artist\": \"King Crimson\",\n                \"year\": 1974,\n                \"youTubeId\": \"OfR6_V91fG8\"\n            },\n            {\n                \"title\": \"Starman\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1972,\n                \"youTubeId\": \"t365MuktYQs\"\n            },\n            {\n                \"title\": \"Starship Trooper\",\n                \"artist\": \"Yes\",\n                \"year\": 1971,\n                \"youTubeId\": \"xk4U8BembHM\"\n            }\n        ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68dc12ebec1b0b5f8f3a628e",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68dc12ebec1b0b5f8f3a628e"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Move Song (Spacey)",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"songs\": [\n            {\n                \"title\": \"Astronomy Domine\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1967,\n                \"youTubeId\": \"8UbNbor3OqQ\"\n            },\n            {\n                \"title\": \"Across the Universe\",\n                \"artist\": \"The Beatles\",\n                \"year\": 1969,\n                \"youTubeId\": \"90M60PzmxEE\"\n            },\n            {\n                \"title\": \"Black Hole Sun\",\n                \"artist\": \"Soundgarden\",\n                \"year\": 1994,\n                \"youTubeId\": \"3mbBbFH9fAg\"\n            },\n            {\n                \"title\": \"Brain Damage/Eclipse\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1973,\n                \"youTubeId\": \"g1OOQP1-wOE\"\n            },\n            {\n                \"title\": \"Fly Me to the Moon\",\n                \"artist\": \"Frank Sinatra\",\n                \"year\": 1964,\n                \"youTubeId\": \"ZEcqHA7dbwM\"\n            },\n            {\n                \"title\": \"In the Meantime\",\n                \"artist\": \"Spacehog\",\n                \"year\": 1994,\n                \"youTubeId\": \"PCsGRCf8T9Y\"\n            },\n            {\n                \"title\": \"Major Tom\",\n                \"artist\": \"Peter Shilling\",\n                \"year\": 1982,\n                \"youTubeId\": \"wO0A0XcWy88\"\n            },\n            {\n                \"title\": \"Man on the Moon\",\n                \"artist\": \"REM\",\n                \"year\": 1992,\n                \"youTubeId\": \"dLxpNiF0YKs\"\n            },\n            {\n                \"title\": \"Rocket Man\",\n                \"artist\": \"Elton John\",\n                \"year\": 1972,\n                \"youTubeId\": \"DtVBCG6ThDk\"\n            },\n            {\n                \"title\": \"Set the Controls for the Heart of the Sun\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1968,\n                \"youTubeId\": \"qupVCTn5Dko\"\n            },\n            {\n                \"title\": \"Space Oddity\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1969,\n                \"youTubeId\": \"iYYRH4apXDo\"\n            },\n            {\n                \"title\": \"Space Song\",\n                \"artist\": \"Beach House\",\n                \"year\": 2015,\n                \"youTubeId\": \"RBtlPT23PTM\"\n            },\n            {\n                \"title\": \"Starless\",\n                \"artist\": \"King Crimson\",\n                \"year\": 1974,\n                \"youTubeId\": \"OfR6_V91fG8\"\n            },\n            {\n                \"title\": \"Starman\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1972,\n                \"youTubeId\": \"t365MuktYQs\"\n            },\n            {\n                \"title\": \"Starship Trooper\",\n                \"artist\": \"Yes\",\n                \"year\": 1971,\n                \"youTubeId\": \"xk4U8BembHM\"\n            }\n        ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e15ca665883a17a3333958",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e15ca665883a17a3333958"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Update Song (Spacey)",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"songs\": [\n            {\n                \"title\": \"Astronomy Domine!!!!!!!!!!\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 2005,\n                \"youTubeId\": \"8UbNbor3OqQ\"\n            },\n            {\n                \"title\": \"Across the Universe\",\n                \"artist\": \"The Beatles\",\n                \"year\": 1969,\n                \"youTubeId\": \"90M60PzmxEE\"\n            },\n            {\n                \"title\": \"Black Hole Sun\",\n                \"artist\": \"Soundgarden\",\n                \"year\": 1994,\n                \"youTubeId\": \"3mbBbFH9fAg\"\n            },\n            {\n                \"title\": \"Brain Damage/Eclipse\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1973,\n                \"youTubeId\": \"g1OOQP1-wOE\"\n            },\n            {\n                \"title\": \"Fly Me to the Moon\",\n                \"artist\": \"Frank Sinatra\",\n                \"year\": 1964,\n                \"youTubeId\": \"ZEcqHA7dbwM\"\n            },\n            {\n                \"title\": \"In the Meantime\",\n                \"artist\": \"Spacehog\",\n                \"year\": 1994,\n                \"youTubeId\": \"PCsGRCf8T9Y\"\n            },\n            {\n                \"title\": \"Major Tom\",\n                \"artist\": \"Peter Shilling\",\n                \"year\": 1982,\n                \"youTubeId\": \"wO0A0XcWy88\"\n            },\n            {\n                \"title\": \"Man on the Moon\",\n                \"artist\": \"REM\",\n                \"year\": 1992,\n                \"youTubeId\": \"dLxpNiF0YKs\"\n            },\n            {\n                \"title\": \"Rocket Man\",\n                \"artist\": \"Elton John\",\n                \"year\": 1972,\n                \"youTubeId\": \"DtVBCG6ThDk\"\n            },\n            {\n                \"title\": \"Set the Controls for the Heart of the Sun\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1968,\n                \"youTubeId\": \"qupVCTn5Dko\"\n            },\n            {\n                \"title\": \"Space Oddity\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1969,\n                \"youTubeId\": \"iYYRH4apXDo\"\n            },\n            {\n                \"title\": \"Space Song\",\n                \"artist\": \"Beach House\",\n                \"year\": 2015,\n                \"youTubeId\": \"RBtlPT23PTM\"\n            },\n            {\n                \"title\": \"Starless\",\n                \"artist\": \"King Crimson\",\n                \"year\": 1974,\n                \"youTubeId\": \"OfR6_V91fG8\"\n            },\n            {\n                \"title\": \"Starman\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1972,\n                \"youTubeId\": \"t365MuktYQs\"\n            },\n            {\n                \"title\": \"Starship Trooper\",\n                \"artist\": \"Yes\",\n                \"year\": 1971,\n                \"youTubeId\": \"xk4U8BembHM\"\n            }\n        ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e15ca665883a17a3333958",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e15ca665883a17a3333958"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Add Song (Spacey)",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"songs\": [\n            {\n                \"title\": \"Test\",\n                \"artist\": \"John Doe\",\n                \"year\": 2005,\n                \"youTubeId\": \"90M60PzmxEE\"\n            },\n            {\n                \"title\": \"Across the Universe\",\n                \"artist\": \"The Beatles\",\n                \"year\": 1969,\n                \"youTubeId\": \"90M60PzmxEE\"\n            },\n            {\n                \"title\": \"Astronomy Domine\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1967,\n                \"youTubeId\": \"8UbNbor3OqQ\"\n            },\n            {\n                \"title\": \"Black Hole Sun\",\n                \"artist\": \"Soundgarden\",\n                \"year\": 1994,\n                \"youTubeId\": \"3mbBbFH9fAg\"\n            },\n            {\n                \"title\": \"Brain Damage/Eclipse\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1973,\n                \"youTubeId\": \"g1OOQP1-wOE\"\n            },\n            {\n                \"title\": \"Fly Me to the Moon\",\n                \"artist\": \"Frank Sinatra\",\n                \"year\": 1964,\n                \"youTubeId\": \"ZEcqHA7dbwM\"\n            },\n            {\n                \"title\": \"In the Meantime\",\n                \"artist\": \"Spacehog\",\n                \"year\": 1994,\n                \"youTubeId\": \"PCsGRCf8T9Y\"\n            },\n            {\n                \"title\": \"Major Tom\",\n                \"artist\": \"Peter Shilling\",\n                \"year\": 1982,\n                \"youTubeId\": \"wO0A0XcWy88\"\n            },\n            {\n                \"title\": \"Man on the Moon\",\n                \"artist\": \"REM\",\n                \"year\": 1992,\n                \"youTubeId\": \"dLxpNiF0YKs\"\n            },\n            {\n                \"title\": \"Rocket Man\",\n                \"artist\": \"Elton John\",\n                \"year\": 1972,\n                \"youTubeId\": \"DtVBCG6ThDk\"\n            },\n            {\n                \"title\": \"Set the Controls for the Heart of the Sun\",\n                \"artist\": \"Pink Floyd\",\n                \"year\": 1968,\n                \"youTubeId\": \"qupVCTn5Dko\"\n            },\n            {\n                \"title\": \"Space Oddity\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1969,\n                \"youTubeId\": \"iYYRH4apXDo\"\n            },\n            {\n                \"title\": \"Space Song\",\n                \"artist\": \"Beach House\",\n                \"year\": 2015,\n                \"youTubeId\": \"RBtlPT23PTM\"\n            },\n            {\n                \"title\": \"Starless\",\n                \"artist\": \"King Crimson\",\n                \"year\": 1974,\n                \"youTubeId\": \"OfR6_V91fG8\"\n            },\n            {\n                \"title\": \"Starman\",\n                \"artist\": \"David Bowie\",\n                \"year\": 1972,\n                \"youTubeId\": \"t365MuktYQs\"\n            },\n            {\n                \"title\": \"Starship Trooper\",\n                \"artist\": \"Yes\",\n                \"year\": 1971,\n                \"youTubeId\": \"xk4U8BembHM\"\n            }\n        ]\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68dc12ebec1b0b5f8f3a628e",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68dc12ebec1b0b5f8f3a628e"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Delete Playlist",
+			"item": [
+				{
+					"name": "Delete Playlist",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlist/68e15ca665883a17a3333958",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlist",
+								"68e15ca665883a17a3333958"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Read Playlist Pairs",
+			"item": [
+				{
+					"name": "Read Playlist Pairs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlistpairs",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlistpairs"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Query Playlists",
+			"item": [
+				{
+					"name": "Playlists Starting With",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/playlists/Spac",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"playlists",
+								"Spac"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Songs",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/songs?artist=David Bowie&year=1969",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"songs"
+							],
+							"query": [
+								{
+									"key": "artist",
+									"value": "David Bowie"
+								},
+								{
+									"key": "year",
+									"value": "1969"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Songs By Title",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/songs?title=Starship Trooper",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"songs"
+							],
+							"query": [
+								{
+									"key": "title",
+									"value": "Starship Trooper"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Songs By Year",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/songs?year=1969",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"songs"
+							],
+							"query": [
+								{
+									"key": "year",
+									"value": "1969"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Songs By Artist",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/songs?artist=The Beatles",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"songs"
+							],
+							"query": [
+								{
+									"key": "artist",
+									"value": "The Beatles"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get Songs By YouTubeId",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseURL}}/api/songs?youTubeId=t365MuktYQs",
+							"host": [
+								"{{baseURL}}"
+							],
+							"path": [
+								"api",
+								"songs"
+							],
+							"query": [
+								{
+									"key": "youTubeId",
+									"value": "t365MuktYQs"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Misc",
+			"item": [
+				{
+					"name": "Get all Playlists",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://localhost:4000/api/playlists",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "4000",
+							"path": [
+								"api",
+								"playlists"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseURL",
+			"value": "",
+			"type": "default"
+		}
+	]
+}
